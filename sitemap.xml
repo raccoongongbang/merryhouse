@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://raccoongongbang.github.io/merryhouse/</loc>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://raccoongongbang.github.io/merryhouse/"/><xhtml:link rel="alternate" hreflang="en-US" href="https://raccoongongbang.github.io/merryhouse/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://raccoongongbang.github.io/merryhouse/"/>
+<image:image><image:loc>https://raccoongongbang.github.io/merryhouse/images/merryhouse-exterior-red-roof.jpg</image:loc><image:caption>빨간 지붕과 현무암 정원이 있는 뉴욕메리하우스 외관</image:caption></image:image>
+<image:image><image:loc>https://raccoongongbang.github.io/merryhouse/images/merryhouse-popart-keyring-table.jpg</image:loc><image:caption>팝아트 액자 아래 키링 진열대</image:caption></image:image>
+<image:image><image:loc>https://raccoongongbang.github.io/merryhouse/images/merryhouse-interior-christmas.jpg</image:loc><image:caption>연말 오너먼트로 꾸민 매장 안</image:caption></image:image>
+<image:image><image:loc>https://raccoongongbang.github.io/merryhouse/images/merryhouse-jeju-snacks-shelf.jpg</image:loc><image:caption>제주 과자와 작은 소품 진열대</image:caption></image:image>
+<lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://raccoongongbang.github.io/merryhouse/en/</loc>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://raccoongongbang.github.io/merryhouse/"/><xhtml:link rel="alternate" hreflang="en-US" href="https://raccoongongbang.github.io/merryhouse/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://raccoongongbang.github.io/merryhouse/"/>
+<lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://raccoongongbang.github.io/merryhouse/index.md</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://raccoongongbang.github.io/merryhouse/llms.txt</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+</urlset>
